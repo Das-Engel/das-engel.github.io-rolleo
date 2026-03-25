@@ -1,0 +1,30 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: red;
+}
+.unica{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    text-align: center;
+}
+.op{
+
+    font-size: larger;
+    border-width: 5px;
+    border-color: black;
+    background-color: red;
+    color: white;
+}
+.op:hover{
+    color: red;
+    background-color: black;
+}
+.anda{
+    display: block;
+    color: red;
+}
